@@ -1,0 +1,4 @@
+Patient,NN prediction,ARM (ours),Anchors (alibi),Surrogate tree,SHAP top-3
+High-risk,Heart Disease,"The model predicted Heart Disease mainly because blood pressure category is stage 2 hypertension, cholesterol is above normal, and glucose is normal.",Systolic_BP > -0.40 AND Cholesterol > 1.00,Systolic_BP>0.10 AND Systolic_BP>0.28 AND Smoking<=0.50,"Systolic_BP +0.22, Cholesterol +0.03, Diastolic_BP +0.03"
+Low-risk,No Heart Disease,"The model predicted No Heart Disease mainly because blood pressure category is normal, cholesterol is normal, and age group is middle adult.",Systolic_BP <= -0.40 AND Age <= -0.75,Systolic_BP<=0.10 AND Cholesterol<=2.50 AND Age<=1.10 AND Weight<=1.44 AND Age<=0.74,"Systolic_BP -0.13, Age -0.10, Cholesterol -0.04"
+Edge case,Heart Disease,No matching rule — system reports no explanation,Systolic_BP > -0.40 AND Cholesterol > 1.00,Systolic_BP>0.10 AND Systolic_BP>0.28 AND Smoking<=0.50,"Systolic_BP +0.20, Cholesterol +0.03, Weight +0.03"

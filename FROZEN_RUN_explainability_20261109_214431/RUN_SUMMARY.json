@@ -1,0 +1,32 @@
+{
+  "run_timestamp": "20261109_214431",
+  "selected_rule_bank": "Consensus-2 rule bank",
+  "arm_summary": {
+    "method": "ARM rule bank (ours)",
+    "fidelity": 0.882716,
+    "coverage": 0.990489,
+    "avg_explanation_size": 2.666667,
+    "runtime_per_instance_s": 0.001
+  },
+  "anchor_summary": {
+    "method": "Anchors (alibi)",
+    "fidelity": 0.971966783669294,
+    "coverage": 0.198662,
+    "avg_explanation_size": 2.6933333333333334,
+    "runtime_per_instance_s": 0.0577835893630981
+  },
+  "tree_summary": {
+    "method": "Surrogate decision tree (rule baseline)",
+    "fidelity": 0.9470827679782904,
+    "coverage": 1.0,
+    "avg_explanation_size": 4.5061058344640434,
+    "runtime_per_instance_s": 1.9037901465572527e-07
+  },
+  "shap_summary": {
+    "method": "SHAP",
+    "fidelity": NaN,
+    "coverage": 1.0,
+    "avg_explanation_size": 3.6866666666666665,
+    "runtime_per_instance_s": 0.032715158462524416
+  }
+}

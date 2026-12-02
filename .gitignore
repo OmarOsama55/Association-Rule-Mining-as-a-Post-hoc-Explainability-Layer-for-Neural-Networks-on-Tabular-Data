@@ -1,0 +1,27 @@
+# Data that must not be redistributed (Kaggle license: Unknown)
+cardio_train.csv
+cardio_balanced_10k.csv
+cardio_final_test_1500.csv
+cardio_ids/rebuilt/
+
+# Training artifacts
+logs/
+lightning_logs/
+logs_*/
+checkpoints*/
+*.ckpt
+
+# Environments and caches
+anchor_env/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

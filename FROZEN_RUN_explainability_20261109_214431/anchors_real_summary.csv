@@ -1,0 +1,2 @@
+method,fidelity,coverage,avg_explanation_size,runtime_per_instance_s
+Anchors (alibi),0.971966783669294,0.198662,2.6933333333333334,0.057783589363098145

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Association Rule Mining as a Post-hoc Explainability Layer for Neural Networks on Tabular Data (code)"
+authors:
+  - family-names: "Ahmed"
+    given-names: "Omar Osama"
+    affiliation: "German University in Cairo"
+  - family-names: "Zakaria"
+    given-names: "Wael"
+    affiliation: "Future University in Egypt; Ain Shams University"
+repository-code: "https://github.com/OmarOsama55/Association-Rule-Mining-as-a-Post-hoc-Explainability-Layer-for-Neural-Networks-on-Tabular-Data"
+preferred-citation:
+  type: conference-paper
+  title: "Association Rule Mining as a Post-hoc Explainability Layer for Neural Networks on Tabular Data"
+  authors:
+    - family-names: "Ahmed"
+      given-names: "Omar Osama"
+    - family-names: "Zakaria"
+      given-names: "Wael"
+  collection-title: "2026 7th International Conference on Computing and Informatics (ICCI)"
+  conference:
+    name: "2026 7th International Conference on Computing and Informatics (ICCI)"
+    city: "Cairo"
+    country: "EG"
+  publisher:
+    name: "IEEE"
+  year: 2026
+license: MIT

@@ -1,0 +1,11 @@
+lightning==2.6.1
+matplotlib==3.10.8
+mlxtend==0.24.0
+numpy==1.26.4
+pandas==3.0.3
+pytorch-lightning==2.6.1
+scikit-learn==1.9.0
+shap==0.44.1
+torch==2.10.0
+torchmetrics==1.9.0
+# alibi==0.9.6  — only needed for run_anchors.py

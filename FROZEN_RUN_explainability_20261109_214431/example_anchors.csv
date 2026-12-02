@@ -1,0 +1,4 @@
+label,anchor,precision,coverage
+High-risk,Systolic_BP > -0.40 AND Cholesterol > 1.00,1.0,0.1487
+Low-risk,Systolic_BP <= -0.40 AND Age <= -0.75,0.9551282051282052,0.1793
+Edge case,Systolic_BP > -0.40 AND Cholesterol > 1.00,0.9823529411764705,0.1393
